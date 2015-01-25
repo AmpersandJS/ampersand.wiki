@@ -1,4 +1,3 @@
-# Travis-CI
 add the following to a file named ```.travis.yml```:
 
 ```
