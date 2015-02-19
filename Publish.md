@@ -1,7 +1,7 @@
 ```
 git checkout master
 git pull
-npm patch
+npm version patch
 git npm publish
 git push --tags
 ```
